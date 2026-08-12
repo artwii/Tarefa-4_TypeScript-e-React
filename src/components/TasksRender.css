@@ -1,0 +1,89 @@
+.taskList {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.taskItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 3rem;
+  width: 30rem;
+  gap: 1rem;
+  padding: 0.5rem 0.5rem 0.5rem 0.5rem;
+  background-color: lightgray;
+  border-radius: 1rem;
+}
+
+.taskInfo {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.taskDescription {
+  align-self: center;
+}
+
+.taskDate {
+  background-color: rgb(174, 174, 174);
+  padding: 0.3rem 0.3rem 0.3rem 0.3rem;
+  border-radius: 1rem;
+}
+
+.taskActions {
+  display: flex;
+  gap: 1rem;
+}
+
+.checkBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border: 0;
+  padding: 0;
+  background-color: rgb(0, 218, 0);
+  border-radius: 0.5rem;
+  transition: 0.2s all ease;
+}
+.checkBtn:hover {
+  transform: scale(1.1);
+}
+.checkBtn:active {
+  transform: scale(1);
+}
+.checkBtn > img {
+  width: 1.6rem;
+  height: 1.6rem;
+}
+
+.deleteBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border: 0;
+  padding: 0;
+  background-color: rgb(255, 75, 75);
+  border-radius: 0.5rem;
+  transition: 0.2s all ease;
+}
+.deleteBtn:hover {
+  transform: scale(1.1);
+}
+.deleteBtn:active {
+  transform: scale(1);
+}
+.deleteBtn > img {
+  width: 1.6rem;
+  height: 1.6rem;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: rgb(174, 174, 174);
+}

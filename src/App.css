@@ -1,0 +1,54 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 5rem;
+  gap: 2rem;
+}
+
+.inputs {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  padding: 0.5rem 0.5rem 0.5rem 0.5rem;
+  border-radius: 1rem;
+  background-color: lightgray;
+}
+
+.addBtn {
+  width: 2rem;
+  height: 2rem;
+  border: 0;
+  padding: 0;
+  background-color: lightgray;
+  transition: 0.2s all ease;
+}
+.addBtn:hover {
+  transform: scale(1.1);
+}
+.addBtn:active {
+  transform: scale(1);
+}
+.addBtn > img {
+  width: 2rem;
+  height: 2rem;
+}
+
+.description {
+  background-color: lightgray;
+  border: 0.2rem solid gray;
+  border-radius: 1rem;
+  padding: 0.3rem 0.3rem 0.3rem 0.3rem;
+}
+
+.date {
+  background-color: lightgray;
+  border: 0.2rem solid gray;
+  border-radius: 1rem;
+  padding: 0.3rem 0.3rem 0.3rem 0.3rem;
+}
+
+.title {
+  font-size: 3rem;
+}
